@@ -1,4 +1,10 @@
-### Hi there 👋
+Romanojp — Java Backend Developer
+
+PERFIL PROFISSIONAL
+João Paulo
+Desenvolvedor Backend Java | Spring Boot | APIs REST
+
+Desenvolvedor com experiência em suporte a sistemas, investigação de problemas e banco de dados. Em evolução contínua para desenvolvimento de aplicações Backend.
 
 <!--
 **Romanojp/Romanojp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
