@@ -16,7 +16,6 @@ Here are some ideas to get you started:
 -->
  <div>
   <a href="https://github.com/Romanojp">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Romanojp&show_icons=true&theme=transparent"/>
 </div>
 <div style="display: inline_block"><br>
   <img align="center" alt="java" height="40" width="50" src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg">
